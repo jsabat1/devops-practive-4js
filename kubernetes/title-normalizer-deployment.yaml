@@ -31,3 +31,10 @@ spec:
           httpGet:
             path: /readyz
             port: 5001
+        resources:
+          requests:
+            cpu: 25m
+            memory: 32Mi
+          limits:
+            cpu: 100m
+            memory: 128Mi
